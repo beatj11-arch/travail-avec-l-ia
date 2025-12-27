@@ -1,0 +1,59 @@
+/* ===== BODY ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ===== COMPOSANT ===== */
+.pricing-card {
+  width: 320px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+/* ===== TITRE ===== */
+.pricing-card h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+/* ===== PRIX ===== */
+.pricing-card .price {
+  font-size: 22px;
+  color: #16a34a;
+  margin-bottom: 15px;
+}
+
+/* ===== FEATURES ===== */
+.features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.features li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ===== BOUTON ===== */
+.btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+}

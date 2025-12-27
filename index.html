@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Carte de prix réutilisable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="app"></div>
+
+  <script>
+    // ===== Composant réutilisable =====
+    function Carte(titre, prix, caracteristiques) {
+      const card = document.createElement("div");
+      card.className = "pricing-card";
+
+      card.innerHTML = `
+        <h2>${titre}</h2>
+        <p class="price">${prix}</p>
+        <ul class="features">
+          ${caracteristiques.map(item => `<li>${item}</li>`).join("")}
+        </ul>
+        <button class="btn">Démarrer l'essai</button>
+      `;
+
+      return card;
+    }
+
+    // ===== Utilisation du composant =====
+    const app = document.getElementById("app");
+
+    app.appendChild(
+      Carte(
+        "Forfait de base",
+        "9,99 $ / mois",
+        [
+          "1 Go de stockage",
+          "Assistance de base",
+          "Toutes les fonctionnalités principales"
+        ]
+      )
+    );
+  </script>
+
+</body>
+</html>
